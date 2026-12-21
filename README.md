@@ -77,3 +77,13 @@ Please cite this software using `CITATION.cff` and cite the associated research 
 ## License
 
 The original project code is distributed under the MIT License. This does not grant rights to third-party datasets, pretrained weights or externally licensed materials.
+
+## DOI
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25499199.svg)](https://doi.org/10.5281/zenodo.25499199)
+
+## Citation
+
+If you use HybridChestNet in your research, please cite the following software release:
+
+Farhadi Birgani, F. (2026). HybridChestNet (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25499199
