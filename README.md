@@ -70,20 +70,18 @@ Reproduction requires authorized access to the source datasets and sufficient co
 
 This release contains source code and aggregate result tables. Image-level manifests and local intermediate files are excluded. Running the notebooks may generate files containing paths or patient-related identifiers. Keep these files private and review them before sharing. The MIT license applies to original project code, not third-party datasets or pretrained weights.
 
-## Citation
-
-Please cite this software using `CITATION.cff` and cite the associated research article. A version-specific Zenodo DOI can be added after the release is archived.
-
-## License
-
-The original project code is distributed under the MIT License. This does not grant rights to third-party datasets, pretrained weights or externally licensed materials.
-
 ## DOI
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25499199.svg)](https://doi.org/10.5281/zenodo.25499199)
 
 ## Citation
 
+Please cite this software using CITATION.cff and cite the associated research article.
+
 If you use HybridChestNet in your research, please cite the following software release:
 
 Farhadi Birgani, F. (2026). HybridChestNet (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25499199
+
+## License
+
+The original project code is distributed under the MIT License. This does not grant rights to third-party datasets, pretrained weights or externally licensed materials.
