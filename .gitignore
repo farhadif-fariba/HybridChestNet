@@ -1,0 +1,34 @@
+# Local data and generated outputs
+data/*
+!data/tables/
+data/tables/*
+!data/tables/*.csv
+runs/
+configs/
+provenance/
+results/
+raw/
+datasets/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+*.dcm
+*.npz
+*.npy
+*.h5
+*.keras
+*.zip
+*.parquet
+# Credentials
+kaggle.json
+.env
+.env.*
+# Python / Jupyter / OS
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+Thumbs.db

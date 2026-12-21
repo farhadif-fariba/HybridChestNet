@@ -1,0 +1,13 @@
+file,exists,bytes,nonempty,status
+posthoc_controlled_pooled_vs_specific.csv,True,1968,True,READY
+patient_level_metrics_D4_D6.csv,True,2340,True,READY
+patient_level_audit_D4_D6.csv,True,268,True,READY
+patient_independence_residual_leakage_audit.csv,True,338,True,READY
+cross_dataset_patient_overlap.csv,True,168,True,READY
+external_overlap_sensitivity_D5_D6.csv,True,2034,True,READY
+posthoc_internal_sensitivity_summary.csv,True,8032,True,READY
+internal_sensitivity_performance_strata.csv,True,2350,True,READY
+class_conditional_calibration_posthoc.csv,True,4151,True,READY
+dataset_source_predictability_sampled_embeddings.csv,True,226,True,READY
+class_distribution_by_dataset_split.csv,True,1150,True,READY
+class_imbalance_and_classwise_performance.csv,True,4578,True,READY

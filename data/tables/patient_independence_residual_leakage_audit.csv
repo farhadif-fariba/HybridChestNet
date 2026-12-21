@@ -1,0 +1,7 @@
+dataset,identifier_type,n_rows_with_identifier,n_unique_identifiers,n_identifiers_spanning_multiple_splits,n_rows_missing_identifier,status
+D4,patient_key,16856,1122,0,0,PASS
+D4,component_id,16856,7326,0,0,PASS
+D4,group_id,16856,940,0,0,PASS
+D6,patient_key,4169,210,0,0,PASS
+D6,component_id,4169,4051,0,0,PASS
+D6,group_id,0,0,0,4169,PASS
