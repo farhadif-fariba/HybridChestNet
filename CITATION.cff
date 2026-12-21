@@ -10,6 +10,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-2534-8623"
 version: "1.0.0"
 date-released: "2026-12-21"
+doi: "10.5281/zenodo.25499199"
 license: MIT
 keywords:
   - COVID-19
