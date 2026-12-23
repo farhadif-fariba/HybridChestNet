@@ -1,7 +1,0 @@
-dataset,images,components,multi_image_components,images_in_multi_image_components,components_shared_with_another_development_dataset,images_clean,images_overlap_with_dev
-D1,8007,4716,385,3676,488.0,,
-D2,7272,4494,1661,4439,1679.0,,
-D3,19778,19496,225,507,1678.0,,
-D4,16856,7326,2118,11648,487.0,,
-D5,3677,2840,459,1296,,783.0,2894.0
-D6,4169,4051,104,222,,3714.0,455.0
